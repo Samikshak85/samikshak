@@ -112,9 +112,9 @@ footer .soc{margin:8px 0}
 /* ========== 0) आपकी जानकारी (यहीं बदलें) ========== */
 const SITE={
  name:"समीक्षक",
- logo:"logo.png",                 // लोगो डालने पर: "logo.png"
- Mukesh Sharma :"",               // संपादक का नाम
- 9826589027:"",                // जैसे "+919876543210"
+ logo:"",                 // लोगो डालने पर: "logo.png"
+ editor:"",               // संपादक का नाम
+ phone:"",                // जैसे "+919876543210"
  email:"",                // जैसे "samikshak@gmail.com"
  address:"भैरूंदा, ज़िला सीहोर (म.प्र.)",
  whatsapp:"",             // जैसे "https://wa.me/919876543210"
@@ -205,8 +205,8 @@ function buildSite(){
   const soc=[["WhatsApp",s.whatsapp],["Facebook",s.facebook],["YouTube",s.youtube],["Instagram",s.instagram],["X",s.x],["Telegram",s.telegram]]
     .filter(x=>x[1]).map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${x[0]}</a>`).join("");
   $("#foot").innerHTML=`<b>${esc(s.name)}</b> · ${esc(s.address)}<br>`
-    +(s.Mukesh Sharma ?`संपादक: ${esc(s.Mukesh Sharma )}<br>`:"")
-    +(s.9826589027?`फ़ोन: <a href="tel:${esc(s.9826589027)}">${esc(s.9826589027)}</a>`:"")
+    +(s.editor?`संपादक: ${esc(s.editor)}<br>`:"")
+    +(s.phone?`फ़ोन: <a href="tel:${esc(s.phone)}">${esc(s.phone)}</a>`:"")
     +(s.email?`ईमेल: <a href="mailto:${esc(s.email)}">${esc(s.email)}</a>`:"")
     +(soc?`<div class="soc">हमें यहाँ फ़ॉलो करें: ${soc}</div>`:"<br>")
     +`<small>विज्ञापनों में किए गए दावों की ज़िम्मेदारी विज्ञापनदाता की है।</small>`;
