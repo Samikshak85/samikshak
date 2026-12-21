@@ -8,14 +8,25 @@ from datetime import datetime, timezone, timedelta
 
 # (नाम, फ़ीड का पता, डिफ़ॉल्ट श्रेणी या None)  -- पता बदला हो तो यहीं सुधारें
 SOURCES = [
-    ("बीबीसी हिंदी",   "https://feeds.bbci.co.uk/hindi/rss.xml", None),
-    ("अमर उजाला",      "https://www.amarujala.com/rss/breaking-news.xml", None),
-    ("आज तक",          "https://www.aajtak.in/rssfeeds/?id=home", None),
-    ("एनडीटीवी ख़बर",   "https://feeds.feedburner.com/ndtvkhabar-latest", None),
-    ("न्यूज़18 हिंदी",  "https://hindi.news18.com/rss/khabar/nation/nation.xml", "देश"),
-    ("टीवी9 हिंदी",     "https://www.tv9hindi.com/feed", None),
-    ("वनइंडिया हिंदी",  "https://hindi.oneindia.com/rss/hindi-news-fb.xml", None),
-    ("द हिंदी",         "https://thehindi.in/feed/", "संस्कृति"),
+    # (नाम, फ़ीड का पता, श्रेणी, पक्की_श्रेणी?)
+    # पक्की_श्रेणी=True हो तो उस फ़ीड की सारी ख़बरें उसी श्रेणी में जाएँगी;
+    # False/None हो तो शीर्षक के शब्दों से श्रेणी तय होगी।
+    ("बीबीसी हिंदी",   "https://feeds.bbci.co.uk/hindi/rss.xml", None, False),
+    ("अमर उजाला",      "https://www.amarujala.com/rss/breaking-news.xml", None, False),
+    ("अमर उजाला",      "https://www.amarujala.com/rss/world.xml", "विदेश", True),
+    ("अमर उजाला",      "https://www.amarujala.com/rss/sports.xml", "खेल", True),
+    ("अमर उजाला",      "https://www.amarujala.com/rss/astrology.xml", "राशिफल", True),
+    ("आज तक",          "https://www.aajtak.in/rssfeeds/?id=home", None, False),
+    ("एनडीटीवी ख़बर",   "https://feeds.feedburner.com/ndtvkhabar-latest", None, False),
+    ("न्यूज़18 हिंदी",  "https://hindi.news18.com/rss/khabar/nation/nation.xml", "देश", False),
+    ("टीवी9 हिंदी",     "https://www.tv9hindi.com/feed", None, False),
+    ("वनइंडिया हिंदी",  "https://hindi.oneindia.com/rss/hindi-news-fb.xml", None, False),
+    ("दैनिक भास्कर",    "https://www.bhaskar.com/rss-v1--category-1061.xml", None, False),
+    ("दैनिक भास्कर",    "https://www.bhaskar.com/rss-v1--category-1125.xml", "विदेश", True),
+    ("दैनिक भास्कर",    "https://www.bhaskar.com/rss-v1--category-1053.xml", "खेल", True),
+    ("दैनिक भास्कर",    "https://www.bhaskar.com/rss-v1--category-11215.xml", "संस्कृति", True),
+    ("दैनिक भास्कर",    "https://www.bhaskar.com/rss-v1--category-3379.xml", "अध्यात्म", True),
+    ("द हिंदी",         "https://thehindi.in/feed/", "संस्कृति", False),
 ]
 PER_SOURCE = 20   # हर स्रोत से अधिकतम ख़बरें
 KEEP_DAYS  = 3    # इतने दिन पुरानी तक की ख़बरें रखें
@@ -26,8 +37,10 @@ IST = timezone(timedelta(hours=5, minutes=30))
 
 # श्रेणी तय करने के शब्द (क्रम महत्वपूर्ण है; जोड़-घटा सकते हैं)
 KEYWORDS = [
+    ("राशिफल", ["राशिफल","आज का भाग्य","साप्ताहिक भविष्यफल"]),
     ("खेल", ["क्रिकेट","मैच","आईपीएल","IPL","ओलंपिक","फुटबॉल","हॉकी","खिलाड़ी","टेस्ट सीरीज","वनडे","टी20","बैडमिंटन","टेनिस","कबड्डी","विश्व कप"]),
     ("साहित्य", ["कविता","साहित्य","कहानी","उपन्यास","कवि","लेखक","पुस्तक","किताब","काव्य"]),
+    ("अध्यात्म", ["अध्यात्म","एकादशी","आरती","पंचांग","व्रत","मंत्र","श्लोक","भागवत","प्रवचन","चालीसा"]),
     ("संस्कृति", ["फिल्म","बॉलीवुड","संस्कृति","मंदिर","त्योहार","उत्सव","मेला","संगीत","गायक","अभिनेता","अभिनेत्री","पूजा","कुंभ","दिवाली","होली","सिनेमा","वेब सीरीज"]),
     ("विदेश", ["अमेरिका","चीन","पाकिस्तान","रूस","यूक्रेन","ब्रिटेन","इजराइल","इज़राइल","गाजा","ईरान","बांग्लादेश","नेपाल","श्रीलंका","ट्रंप","संयुक्त राष्ट्र","जापान","फ्रांस","जर्मनी","कनाडा","ऑस्ट्रेलिया","अफगानिस्तान","तालिबान"]),
     ("राजनीति", ["चुनाव","भाजपा","कांग्रेस","मंत्री","मुख्यमंत्री","प्रधानमंत्री","विधानसभा","लोकसभा","राज्यसभा","सांसद","विधायक","राजनीति","विपक्ष","मोदी","राहुल गांधी","केजरीवाल"]),
@@ -94,7 +107,7 @@ def clean(t, n=220):
 def main():
     cutoff = datetime.now(IST).date() - timedelta(days=KEEP_DAYS)
     items, seen = [], set()
-    for name, url, default in SOURCES:
+    for name, url, default, strict in SOURCES:
         try:
             raw = parse(fetch(url))
         except Exception as e:
@@ -117,7 +130,11 @@ def main():
                 summ = summ[len(title):].strip(" -–:")
             if summ == title:
                 summ = ""
-            cat = classify(title + " " + summ) or default or "देश"
+            text = title + " " + summ
+            if strict and default:
+                cat = "राशिफल" if (default == "अध्यात्म" and "राशिफल" in text) else default
+            else:
+                cat = classify(text) or default or "देश"
             seen.update([key, title])
             items.append({"id": "a" + hashlib.md5(link.encode()).hexdigest()[:10],
                           "title": title, "cat": cat, "place": "",
