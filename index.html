@@ -74,6 +74,10 @@ footer a{color:inherit;text-decoration:underline;margin-right:12px}
 footer .soc{margin:8px 0}
 .share{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
 .share a,.share button{border:1px solid var(--sea);color:var(--sea);background:none;padding:2px 14px;border-radius:99px;font:600 15px "Noto Sans Devanagari",sans-serif;cursor:pointer}
+.pic{position:relative}
+.play{position:absolute;right:8px;bottom:8px;background:var(--red);color:#fff;font:600 13px "Noto Sans Devanagari",sans-serif;padding:0 8px;border-radius:2px}
+.vid{position:relative;aspect-ratio:16/9;margin:12px 0;background:#000}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 </style>
 </head>
 <body>
@@ -121,7 +125,7 @@ const SITE={
  facebook:"", youtube:"", instagram:"", x:"", telegram:""
 };
 /* ========== 1) सेटिंग्स ========== */
-const CATS = ["सभी","स्थानीय","देश","विदेश","खेल","राजनीति","संस्कृति","साहित्य","अन्य"];
+const CATS = ["सभी","स्थानीय","देश","विदेश","खेल","राजनीति","संस्कृति","साहित्य","अन्य","वीडियो"];
 const PLACES = ["सभी क्षेत्र","भैरूंदा","नसरुल्लागंज","बुधनी","सीहोर","भोपाल"];
 
 /* ========== 2) विज्ञापन (पार्टी/कंपनी) ==========
@@ -162,11 +166,16 @@ function adHTML(slot,n=0){
     :`<div class="txt">${esc(a.text)}<em>${esc(a.sub)}</em></div>`;
   return `<div class="ad"><small>विज्ञापन · ${esc(a.sponsor)}</small><a href="${esc(a.link)}" target="_blank" rel="sponsored noopener">${inner}</a></div>`;
 }
-function pic(n){return n.img?`<img src="${esc(n.img)}" alt="" loading="lazy">`:""}
+function ytId(u){const m=String(u||"").match(/(?:youtu\.be\/|[?&]v=|\/shorts\/|\/embed\/|\/live\/)([\w-]{11})/);return m?m[1]:""}
+function pic(n){const id=ytId(n.video),t=n.img||(id?`https://i.ytimg.com/vi/${id}/hqdefault.jpg`:"");
+  return (t?`<img src="${esc(t)}" alt="" loading="lazy">`:"")+(n.video?'<span class="play">▶ वीडियो</span>':"")}
+function vidHTML(n){const id=ytId(n.video);
+  if(id) return `<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${id}" title="${esc(n.title)}" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>`;
+  return n.img?`<img src="${esc(n.img)}" alt="" style="max-width:100%">`:""}
 function tag(n){return `<span class="tag ${n.cat==='स्थानीय'?'local':''}">${esc(n.cat)}</span> <span class="meta">${esc(n.place||"")} · ${fmt(n.date)}</span>`}
 
 function render(){
-  let list=NEWS.filter(n=>(cat==="सभी"||n.cat===cat)&&(place==="सभी क्षेत्र"||n.place===place)&&(!query||(n.title+n.summary).includes(query)));
+  let list=NEWS.filter(n=>(cat==="सभी"||(cat==="वीडियो"?!!n.video:n.cat===cat))&&(place==="सभी क्षेत्र"||n.place===place)&&(!query||(n.title+n.summary).includes(query)));
   list.sort((a,b)=>b.date.localeCompare(a.date)||b.id-a.id);
   const f=$("#feed");
   if(!list.length){f.innerHTML='<div class="empty">इस श्रेणी में अभी कोई ख़बर नहीं है।</div>';return;}
@@ -181,7 +190,7 @@ function render(){
 function open_(id){
   const n=NEWS.find(x=>x.id==id); if(!n) return;
   const url=location.href.split("#")[0]+"#khabar-"+n.id, msg=encodeURIComponent(n.title+" – समीक्षक\n"+url);
-  $("#full").innerHTML=`<button class="close" id="x">बंद करें</button>${tag(n)}<h2 class="hl">${esc(n.title)}</h2>${n.img?`<img src="${esc(n.img)}" alt="" style="max-width:100%">`:""}`
+  $("#full").innerHTML=`<button class="close" id="x">बंद करें</button>${tag(n)}<h2 class="hl">${esc(n.title)}</h2>${vidHTML(n)}`
    +n.body.split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join("")
    +adHTML("feed",n.id)+`<div class="share"><b>शेयर करें:</b><a href="https://wa.me/?text=${msg}" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}" target="_blank" rel="noopener">Facebook</a><a href="https://twitter.com/intent/tweet?text=${msg}" target="_blank" rel="noopener">X</a><a href="https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(n.title)}" target="_blank" rel="noopener">Telegram</a><button type="button" id="cp">लिंक कॉपी करें</button></div>`;
   $("#reader").classList.add("on"); history.replaceState(null,"","#khabar-"+n.id);
