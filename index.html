@@ -111,7 +111,7 @@ const PLACES = ["सभी क्षेत्र","भैरूंदा","न�
  slot: top | side | side2 | feed   (feed = हर 4 ख़बर के बाद)
  image खाली हो तो text दिखेगा। from/to: YYYY-MM-DD (वैकल्पिक)।
  ग्राहक बदलना हो तो सिर्फ़ यह सूची बदलें। */
-const ADS = [
+let ADS = [
   {slot:"top",  sponsor:"उदाहरण पार्टी", text:"आपके क्षेत्र का विकास, आपकी भागीदारी", sub:"विज्ञापन देने के लिए संपर्क करें", image:"", link:"#", from:"2026-01-01", to:"2027-12-31"},
   {slot:"side", sponsor:"स्थानीय व्यापारी", text:"यहाँ आपका विज्ञापन", sub:"300×250 साइज़", image:"", link:"#"},
   {slot:"feed", sponsor:"उदाहरण प्रत्याशी", text:"जनसेवा का संकल्प", sub:"पार्टी विज्ञापन", image:"", link:"#"},
@@ -183,6 +183,7 @@ $("#q").addEventListener("input",e=>{query=e.target.value.trim();render()});
 
 async function init(){
   try{const r=await fetch("news.json",{cache:"no-cache"});if(!r.ok)throw 0;NEWS=await r.json()}catch(e){NEWS=SAMPLE}
+  try{const r=await fetch("ads.json",{cache:"no-cache"});if(r.ok)ADS=await r.json()}catch(e){}
   buttons($("#cats"),CATS,()=>cat,v=>cat=v);
   buttons($("#places"),PLACES,()=>place,v=>place=v);
   $("#ad-top").innerHTML=adHTML("top"); $("#ad-side").innerHTML=adHTML("side"); $("#ad-side2").innerHTML=adHTML("side2");
