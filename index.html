@@ -157,7 +157,7 @@ function render(){
   let html=`<article class="lead"><a class="pic" href="#" data-id="${h.id}">${pic(h)}</a><div>${tag(h)}<h2 class="hl"><a href="#" data-id="${h.id}">${esc(h.title)}</a></h2><p>${esc(h.summary)}</p></div></article>`;
   rest.forEach((n,i)=>{
     html+=`<article class="item"><a class="pic" href="#" data-id="${n.id}">${pic(n)}</a><div>${tag(n)}<h3 class="hl"><a href="#" data-id="${n.id}">${esc(n.title)}</a></h3><p>${esc(n.summary)}</p></div></article>`;
-    if((i+1)%4===0) html+=adHTML("feed",i/4);
+    if((i+1)%4===0) html+=adHTML("feed",Math.floor(i/4));
   });
   f.innerHTML=html;
 }
