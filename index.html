@@ -78,6 +78,9 @@ footer .soc{margin:8px 0}
 .play{position:absolute;right:8px;bottom:8px;background:var(--red);color:#fff;font:600 13px "Noto Sans Devanagari",sans-serif;padding:0 8px;border-radius:2px}
 .vid{position:relative;aspect-ratio:16/9;margin:12px 0;background:#000}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.item.noimg,.lead.noimg{grid-template-columns:1fr}
+.src{display:inline-block;background:var(--sea);color:#fff;padding:4px 16px;border-radius:2px;font-weight:600}
+#more{padding:8px 24px;border:1px solid var(--sea);background:none;color:var(--sea);font:600 16px "Noto Sans Devanagari",sans-serif;cursor:pointer;border-radius:99px}
 </style>
 </head>
 <body>
@@ -152,7 +155,8 @@ const SAMPLE = [
 
 /* ========== 4) कोड ========== */
 const $=s=>document.querySelector(s);
-let NEWS=[], cat="सभी", place="सभी क्षेत्र", query="";
+let NEWS=[], cat="सभी", place="सभी क्षेत्र", query="", limit=20;
+const byNew=(a,b)=>b.date.localeCompare(a.date)||(!!a.auto-!!b.auto)||String(b.id).localeCompare(String(a.id),undefined,{numeric:true});
 const esc=t=>String(t||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=d=>new Date(d+"T00:00:00").toLocaleDateString("hi-IN",{day:"numeric",month:"long",year:"numeric"});
 $("#today").textContent=new Date().toLocaleDateString("hi-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
@@ -172,26 +176,27 @@ function pic(n){const id=ytId(n.video),t=n.img||(id?`https://i.ytimg.com/vi/${id
 function vidHTML(n){const id=ytId(n.video);
   if(id) return `<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${id}" title="${esc(n.title)}" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>`;
   return n.img?`<img src="${esc(n.img)}" alt="" style="max-width:100%">`:""}
-function tag(n){return `<span class="tag ${n.cat==='स्थानीय'?'local':''}">${esc(n.cat)}</span> <span class="meta">${esc(n.place||"")} · ${fmt(n.date)}</span>`}
+function tag(n){return `<span class="tag ${n.cat==='स्थानीय'?'local':''}">${esc(n.cat)}</span> <span class="meta">${esc(n.source?"स्रोत: "+n.source:(n.place||""))} · ${fmt(n.date)}</span>`}
 
 function render(){
   let list=NEWS.filter(n=>(cat==="सभी"||(cat==="वीडियो"?!!n.video:n.cat===cat))&&(place==="सभी क्षेत्र"||n.place===place)&&(!query||(n.title+n.summary).includes(query)));
-  list.sort((a,b)=>b.date.localeCompare(a.date)||b.id-a.id);
+  list.sort(byNew);
   const f=$("#feed");
   if(!list.length){f.innerHTML='<div class="empty">इस श्रेणी में अभी कोई ख़बर नहीं है।</div>';return;}
-  const [h,...rest]=list;
-  let html=`<article class="lead"><a class="pic" href="#" data-id="${h.id}">${pic(h)}</a><div>${tag(h)}<h2 class="hl"><a href="#" data-id="${h.id}">${esc(h.title)}</a></h2><p>${esc(h.summary)}</p></div></article>`;
+  const [h,...rest]=list.slice(0,limit);const hp=pic(h);
+  let html=`<article class="lead${hp?"":" noimg"}">${hp?`<a class="pic" href="#" data-id="${h.id}">${hp}</a>`:""}<div>${tag(h)}<h2 class="hl"><a href="#" data-id="${h.id}">${esc(h.title)}</a></h2><p>${esc(h.summary)}</p></div></article>`;
   rest.forEach((n,i)=>{
-    html+=`<article class="item"><a class="pic" href="#" data-id="${n.id}">${pic(n)}</a><div>${tag(n)}<h3 class="hl"><a href="#" data-id="${n.id}">${esc(n.title)}</a></h3><p>${esc(n.summary)}</p></div></article>`;
+    const p=pic(n);html+=`<article class="item${p?"":" noimg"}">${p?`<a class="pic" href="#" data-id="${n.id}">${p}</a>`:""}<div>${tag(n)}<h3 class="hl"><a href="#" data-id="${n.id}">${esc(n.title)}</a></h3><p>${esc(n.summary)}</p></div></article>`;
     if((i+1)%4===0) html+=adHTML("feed",Math.floor(i/4));
   });
-  f.innerHTML=html;
+  f.innerHTML=html+(list.length>limit?'<p style="text-align:center"><button id="more" type="button">और ख़बरें दिखाएँ</button></p>':"");
+  const mb=$("#more");if(mb)mb.onclick=()=>{limit+=20;render()};
 }
 function open_(id){
   const n=NEWS.find(x=>x.id==id); if(!n) return;
   const url=location.href.split("#")[0]+"#khabar-"+n.id, msg=encodeURIComponent(n.title+" – समीक्षक\n"+url);
   $("#full").innerHTML=`<button class="close" id="x">बंद करें</button>${tag(n)}<h2 class="hl">${esc(n.title)}</h2>${vidHTML(n)}`
-   +n.body.split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join("")
+   +(n.body||n.summary||"").split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join("")+(n.link?`<p><a class="src" href="${esc(n.link)}" target="_blank" rel="noopener nofollow">पूरी ख़बर ${esc(n.source||"स्रोत")} पर पढ़ें ↗</a></p>`:"")
    +adHTML("feed",n.id)+`<div class="share"><b>शेयर करें:</b><a href="https://wa.me/?text=${msg}" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}" target="_blank" rel="noopener">Facebook</a><a href="https://twitter.com/intent/tweet?text=${msg}" target="_blank" rel="noopener">X</a><a href="https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(n.title)}" target="_blank" rel="noopener">Telegram</a><button type="button" id="cp">लिंक कॉपी करें</button></div>`;
   $("#reader").classList.add("on"); history.replaceState(null,"","#khabar-"+n.id);
   $("#x").onclick=close_; $("#x").focus();
@@ -204,9 +209,9 @@ $("#reader").addEventListener("click",e=>{if(e.target.id==="reader")close_()});
 
 function buttons(el,items,get,set){
   el.innerHTML=items.map(x=>`<button type="button" aria-pressed="${x===get()}">${x}</button>`).join("");
-  el.onclick=e=>{const b=e.target.closest("button");if(!b)return;set(b.textContent);buttons(el,items,get,set);render()};
+  el.onclick=e=>{const b=e.target.closest("button");if(!b)return;set(b.textContent);limit=20;buttons(el,items,get,set);render()};
 }
-$("#q").addEventListener("input",e=>{query=e.target.value.trim();render()});
+$("#q").addEventListener("input",e=>{query=e.target.value.trim();limit=20;render()});
 
 function buildSite(){
   const s=SITE;
@@ -223,15 +228,16 @@ function buildSite(){
 async function init(){
   buildSite();
   try{const r=await fetch("news.json",{cache:"no-cache"});if(!r.ok)throw 0;NEWS=await r.json()}catch(e){NEWS=SAMPLE}
+  try{const r=await fetch("auto.json",{cache:"no-cache"});if(r.ok)NEWS=NEWS.concat(await r.json())}catch(e){}
   try{const r=await fetch("ads.json",{cache:"no-cache"});if(r.ok)ADS=await r.json()}catch(e){}
   buttons($("#cats"),CATS,()=>cat,v=>cat=v);
   buttons($("#places"),PLACES,()=>place,v=>place=v);
   $("#ad-top").innerHTML=adHTML("top"); $("#ad-side").innerHTML=adHTML("side"); $("#ad-side2").innerHTML=adHTML("side2");
-  const sorted=[...NEWS].sort((a,b)=>b.date.localeCompare(a.date));
+  const sorted=[...NEWS].sort(byNew);
   $("#ticker").textContent=sorted.slice(0,5).map(n=>n.title).join("  ●  ");
-  $("#popular").innerHTML=[...NEWS].sort((a,b)=>(b.views||0)-(a.views||0)).slice(0,5).map(n=>`<li><a href="#" data-id="${n.id}">${esc(n.title)}</a></li>`).join("");
+  $("#popular").innerHTML=NEWS.filter(n=>!n.auto).sort((a,b)=>(b.views||0)-(a.views||0)).slice(0,5).map(n=>`<li><a href="#" data-id="${n.id}">${esc(n.title)}</a></li>`).join("");
   render();
-  const m=location.hash.match(/khabar-(\d+)/); if(m) open_(m[1]);
+  const m=location.hash.match(/khabar-(\w+)/); if(m) open_(m[1]);
 }
 init();
 </script>
