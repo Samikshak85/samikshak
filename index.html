@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>समीक्षक – भैरूंदा से भोपाल तक की खबरें</title>
 <meta name="description" content="समीक्षक: भैरूंदा, नसरुल्लागंज, सीहोर और भोपाल की रोज़ाना ख़बरें, साथ में देश-विदेश, खेल, राजनीति, संस्कृति और साहित्य।">
+<link rel="icon" href="logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="समीक्षक – भैरूंदा से भोपाल तक की खबरें">
+<meta property="og:description" content="भैरूंदा, नसरुल्लागंज, सीहोर और भोपाल की रोज़ाना ख़बरें।">
+<meta property="og:image" content="https://samikshak.nasrullaganj.workers.dev/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
@@ -64,12 +69,17 @@ aside ol{margin:8px 0 0;padding-left:22px}aside li{padding:6px 0;border-bottom:1
 .share a{display:inline-block;margin-right:10px;color:var(--sea);font-weight:600;font-size:15px}
 footer{margin-top:40px;background:var(--ink);color:var(--paper);padding:24px 0;font-size:15px}
 @media (prefers-color-scheme:dark){footer{background:#0a0f14}}
+.brand img{height:56px;width:auto;display:block}
+footer a{color:inherit;text-decoration:underline;margin-right:12px}
+footer .soc{margin:8px 0}
+.share{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.share a,.share button{border:1px solid var(--sea);color:var(--sea);background:none;padding:2px 14px;border-radius:99px;font:600 15px "Noto Sans Devanagari",sans-serif;cursor:pointer}
 </style>
 </head>
 <body>
 
 <header class="top"><div class="wrap brand">
-  <h1>समीक्षक</h1><p>भैरूंदा से भोपाल तक, हर दिन की ख़बर</p>
+  <h1 id="logo">समीक्षक</h1><p>भैरूंदा से भोपाल तक, हर दिन की ख़बर</p>
   <div class="date" id="today"></div>
 </div></header>
 
@@ -96,13 +106,20 @@ footer{margin-top:40px;background:var(--ink);color:var(--paper);padding:24px 0;f
 
 <div class="reader" id="reader" role="dialog" aria-modal="true"><article id="full"></article></div>
 
-<footer><div class="wrap">
-  <b>समीक्षक</b> · भैरूंदा, ज़िला सीहोर (म.प्र.)<br>
-  संपादक: <!-- अपना नाम लिखें --> आपका नाम · संपर्क: <!-- ईमेल/फ़ोन --> samikshak@example.com<br>
-  <small>विज्ञापनों में किए गए दावों की ज़िम्मेदारी विज्ञापनदाता की है।</small>
-</div></footer>
+<footer><div class="wrap" id="foot"></div></footer>
 
 <script>
+/* ========== 0) आपकी जानकारी (यहीं बदलें) ========== */
+const SITE={
+ name:"समीक्षक",
+ logo:"",                 // लोगो डालने पर: "logo.png"
+ editor:"",               // संपादक का नाम
+ phone:"",                // जैसे "+919876543210"
+ email:"",                // जैसे "samikshak@gmail.com"
+ address:"भैरूंदा, ज़िला सीहोर (म.प्र.)",
+ whatsapp:"",             // जैसे "https://wa.me/919876543210"
+ facebook:"", youtube:"", instagram:"", x:"", telegram:""
+};
 /* ========== 1) सेटिंग्स ========== */
 const CATS = ["सभी","स्थानीय","देश","विदेश","खेल","राजनीति","संस्कृति","साहित्य","अन्य"];
 const PLACES = ["सभी क्षेत्र","भैरूंदा","नसरुल्लागंज","बुधनी","सीहोर","भोपाल"];
@@ -166,9 +183,10 @@ function open_(id){
   const url=location.href.split("#")[0]+"#khabar-"+n.id, msg=encodeURIComponent(n.title+" – समीक्षक\n"+url);
   $("#full").innerHTML=`<button class="close" id="x">बंद करें</button>${tag(n)}<h2 class="hl">${esc(n.title)}</h2>${n.img?`<img src="${esc(n.img)}" alt="" style="max-width:100%">`:""}`
    +n.body.split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join("")
-   +adHTML("feed",n.id)+`<div class="share"><a href="https://wa.me/?text=${msg}" target="_blank" rel="noopener">WhatsApp पर भेजें</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}" target="_blank" rel="noopener">Facebook</a></div>`;
+   +adHTML("feed",n.id)+`<div class="share"><b>शेयर करें:</b><a href="https://wa.me/?text=${msg}" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}" target="_blank" rel="noopener">Facebook</a><a href="https://twitter.com/intent/tweet?text=${msg}" target="_blank" rel="noopener">X</a><a href="https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(n.title)}" target="_blank" rel="noopener">Telegram</a><button type="button" id="cp">लिंक कॉपी करें</button></div>`;
   $("#reader").classList.add("on"); history.replaceState(null,"","#khabar-"+n.id);
   $("#x").onclick=close_; $("#x").focus();
+  $("#cp").onclick=async()=>{try{await navigator.clipboard.writeText(url);$("#cp").textContent="कॉपी हो गया"}catch(e){prompt("लिंक कॉपी करें:",url)}};
 }
 function close_(){$("#reader").classList.remove("on");history.replaceState(null,"",location.pathname)}
 document.addEventListener("keydown",e=>{if(e.key==="Escape")close_()});
@@ -181,7 +199,20 @@ function buttons(el,items,get,set){
 }
 $("#q").addEventListener("input",e=>{query=e.target.value.trim();render()});
 
+function buildSite(){
+  const s=SITE;
+  if(s.logo) $("#logo").innerHTML=`<img src="${esc(s.logo)}" alt="${esc(s.name)}">`;
+  const soc=[["WhatsApp",s.whatsapp],["Facebook",s.facebook],["YouTube",s.youtube],["Instagram",s.instagram],["X",s.x],["Telegram",s.telegram]]
+    .filter(x=>x[1]).map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${x[0]}</a>`).join("");
+  $("#foot").innerHTML=`<b>${esc(s.name)}</b> · ${esc(s.address)}<br>`
+    +(s.editor?`संपादक: ${esc(s.editor)}<br>`:"")
+    +(s.phone?`फ़ोन: <a href="tel:${esc(s.phone)}">${esc(s.phone)}</a>`:"")
+    +(s.email?`ईमेल: <a href="mailto:${esc(s.email)}">${esc(s.email)}</a>`:"")
+    +(soc?`<div class="soc">हमें यहाँ फ़ॉलो करें: ${soc}</div>`:"<br>")
+    +`<small>विज्ञापनों में किए गए दावों की ज़िम्मेदारी विज्ञापनदाता की है।</small>`;
+}
 async function init(){
+  buildSite();
   try{const r=await fetch("news.json",{cache:"no-cache"});if(!r.ok)throw 0;NEWS=await r.json()}catch(e){NEWS=SAMPLE}
   try{const r=await fetch("ads.json",{cache:"no-cache"});if(r.ok)ADS=await r.json()}catch(e){}
   buttons($("#cats"),CATS,()=>cat,v=>cat=v);
