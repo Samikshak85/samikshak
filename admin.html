@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>समीक्षक – संचालन पैनल</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16202b;--paper:#f6f7f9;--card:#fff;--line:#d9dee4;--red:#b5201c;--sea:#0e5a6b}
+@media (prefers-color-scheme:dark){:root{--ink:#e8ecf0;--paper:#10161c;--card:#18212a;--line:#2a3541;--red:#ef6b63;--sea:#5cc0d4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 "Noto Sans Devanagari",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{margin:0 0 12px;font-size:26px}
+.tabs{display:flex;gap:6px;margin:12px 0}
+.tabs button{flex:1;padding:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 16px inherit;font-family:inherit;cursor:pointer;border-radius:4px}
+.tabs button.on{background:var(--sea);color:#fff;border-color:var(--sea)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:16px;margin-bottom:16px}
+label{display:block;font-weight:600;margin:12px 0 4px}
+input,select,textarea{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--ink);font:inherit}
+textarea{min-height:200px}
+.go{margin-top:16px;width:100%;padding:12px;background:var(--red);color:#fff;border:0;border-radius:4px;font:600 18px inherit;font-family:inherit;cursor:pointer}
+.go:disabled{opacity:.5}
+.row{display:flex;gap:10px}.row>*{flex:1}
+.list div{display:flex;gap:10px;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.list button{background:none;border:1px solid var(--red);color:var(--red);padding:2px 10px;border-radius:4px;cursor:pointer;font-family:inherit}
+#status{position:sticky;top:0;padding:10px 14px;border-radius:4px;margin:8px 0;display:none;font-weight:600}
+#status.ok{display:block;background:#d9f2e0;color:#0b5c24}
+#status.err{display:block;background:#fbe0de;color:#8d1510}
+#status.wait{display:block;background:#fff3cd;color:#6b5200}
+small{color:#7b8794}
+.hide{display:none}
+</style>
+</head>
+<body><div class="wrap">
+<h1>समीक्षक – संचालन पैनल</h1>
+<div id="status"></div>
+
+<details class="card" id="setup">
+<summary><b>पहली बार की सेटिंग (एक बार भरें)</b></summary>
+<label>GitHub टोकन</label><input id="token" type="password" placeholder="github_pat_...">
+<div class="row"><div><label>GitHub यूज़रनेम</label><input id="owner" value="Samikshak85"></div>
+<div><label>Repository नाम</label><input id="repo" value="samikshak"></div></div>
+<button class="go" id="saveCfg" style="background:var(--sea)">सेटिंग सहेजें</button>
+<small>टोकन सिर्फ़ इसी ब्राउज़र में रहता है। इसे किसी को न दें।</small>
+</details>
+
+<div class="tabs">
+<button class="on" data-t="news">ख़बर जोड़ें</button>
+<button data-t="ads">विज्ञापन</button>
+<button data-t="manage">पुरानी ख़बरें</button>
+</div>
+
+<section id="t-news" class="card">
+<label>शीर्षक</label><input id="n-title">
+<div class="row"><div><label>श्रेणी</label><select id="n-cat"></select></div>
+<div><label>क्षेत्र</label><select id="n-place"></select></div></div>
+<label>तारीख़</label><input id="n-date" type="date">
+<label>दो पंक्ति का सार</label><input id="n-sum">
+<label>पूरी ख़बर <small>(अनुच्छेद बदलने के लिए खाली पंक्ति छोड़ें)</small></label><textarea id="n-body"></textarea>
+<label>फोटो (वैकल्पिक)</label><input id="n-img" type="file" accept="image/*">
+<button class="go" id="pubNews">ख़बर प्रकाशित करें</button>
+</section>
+
+<section id="t-ads" class="card hide">
+<label>विज्ञापनदाता / पार्टी का नाम</label><input id="a-sp">
+<label>विज्ञापन की जगह</label>
+<select id="a-slot"><option value="top">सबसे ऊपर (बड़ा बैनर)</option><option value="side">दाईं पट्टी (ऊपर)</option><option value="side2">दाईं पट्टी (नीचे)</option><option value="feed">ख़बरों के बीच</option></select>
+<label>विज्ञापन का शीर्षक</label><input id="a-text">
+<label>छोटी पंक्ति (वैकल्पिक)</label><input id="a-sub">
+<label>क्लिक करने पर खुलने वाला लिंक (वैकल्पिक)</label><input id="a-link" placeholder="https://...">
+<div class="row"><div><label>शुरू तारीख़</label><input id="a-from" type="date"></div>
+<div><label>अंतिम तारीख़</label><input id="a-to" type="date"></div></div>
+<label>बैनर की फोटो (वैकल्पिक)</label><input id="a-img" type="file" accept="image/*">
+<button class="go" id="pubAd">विज्ञापन सहेजें</button>
+<h3>चल रहे विज्ञापन</h3><div class="list" id="adList"></div>
+</section>
+
+<section id="t-manage" class="card hide">
+<h3>प्रकाशित ख़बरें</h3><div class="list" id="newsList"></div>
+</section>
+</div>
+
+<script>
+const CATS=["स्थानीय","देश","विदेश","खेल","राजनीति","संस्कृति","साहित्य","अन्य"];
+const PLACES=["भैरूंदा","नसरुल्लागंज","बुधनी","सीहोर","भोपाल","अन्य"];
+const $=s=>document.querySelector(s);
+const esc=t=>String(t||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let cfg=JSON.parse(localStorage.getItem("smk")||"{}");
+$("#token").value=cfg.token||""; if(cfg.owner)$("#owner").value=cfg.owner; if(cfg.repo)$("#repo").value=cfg.repo;
+if(!cfg.token)$("#setup").open=true;
+$("#n-cat").innerHTML=CATS.map(c=>`<option>${c}</option>`).join("");
+$("#n-place").innerHTML=PLACES.map(c=>`<option>${c}</option>`).join("");
+$("#n-date").value=new Date().toLocaleDateString("en-CA");
+$("#saveCfg").onclick=()=>{cfg={token:$("#token").value.trim(),owner:$("#owner").value.trim(),repo:$("#repo").value.trim()};localStorage.setItem("smk",JSON.stringify(cfg));say("ok","सेटिंग सहेज ली गई।");$("#setup").open=false;refresh()};
+
+function say(k,m){const s=$("#status");s.className=k;s.textContent=m}
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("on",x===b));
+  ["news","ads","manage"].forEach(t=>$("#t-"+t).classList.toggle("hide",t!==b.dataset.t));
+});
+
+const enc=s=>btoa(unescape(encodeURIComponent(s)));
+const dec=b=>decodeURIComponent(escape(atob(b.replace(/\n/g,""))));
+async function api(path,method="GET",body){
+  const r=await fetch(`https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/${path}`,{method,headers:{Authorization:"Bearer "+cfg.token,Accept:"application/vnd.github+json"},body:body?JSON.stringify(body):undefined});
+  if(r.status===404&&method==="GET")return null;
+  if(!r.ok){const e=await r.json().catch(()=>({}));throw new Error(r.status===401?"टोकन गलत है या पुराना हो गया है।":r.status===403||r.status===404?"टोकन को इस repository में Contents: Read and write की अनुमति नहीं है।":(e.message||"GitHub में दिक्कत आई।"))}
+  return r.json();
+}
+async function getJSON(path){const f=await api(path+"?t="+Date.now());return f?{data:JSON.parse(dec(f.content)),sha:f.sha}:{data:[],sha:null}}
+const putJSON=(path,data,sha,msg)=>api(path,"PUT",{message:msg,content:enc(JSON.stringify(data,null,1)),...(sha?{sha}:{})});
+
+function resize(file){return new Promise((res,rej)=>{
+  const img=new Image();img.onload=()=>{const w=Math.min(1000,img.width),h=img.height*w/img.width;
+    const c=document.createElement("canvas");c.width=w;c.height=h;c.getContext("2d").drawImage(img,0,0,w,h);
+    res(c.toDataURL("image/jpeg",.8).split(",")[1])};
+  img.onerror=()=>rej(new Error("फोटो खुल नहीं पाई।"));img.src=URL.createObjectURL(file)})}
+async function upImg(file){
+  const path="images/"+Date.now()+".jpg";
+  await api(path,"PUT",{message:"फोटो",content:await resize(file)});
+  return path;
+}
+function need(){if(!cfg.token){$("#setup").open=true;say("err","पहले ऊपर टोकन की सेटिंग भरें।");return false}return true}
+async function run(btn,fn){
+  if(!need())return;btn.disabled=true;say("wait","कृपया रुकें…");
+  try{await fn()}catch(e){say("err",e.message)}finally{btn.disabled=false}
+}
+
+$("#pubNews").onclick=function(){run(this,async()=>{
+  const title=$("#n-title").value.trim(),body=$("#n-body").value.trim();
+  if(!title||!body)throw new Error("शीर्षक और पूरी ख़बर ज़रूरी हैं।");
+  const {data,sha}=await getJSON("news.json");
+  const f=$("#n-img").files[0];const img=f?await upImg(f):"";
+  data.unshift({id:Math.max(0,...data.map(n=>n.id))+1,title,cat:$("#n-cat").value,place:$("#n-place").value,date:$("#n-date").value,img,summary:$("#n-sum").value.trim(),body,views:0});
+  await putJSON("news.json",data,sha,"ख़बर: "+title);
+  ["#n-title","#n-sum","#n-body","#n-img"].forEach(s=>$(s).value="");
+  say("ok","ख़बर भेज दी गई है। साइट पर 1-2 मिनट में दिखेगी।");refresh();
+})};
+
+$("#pubAd").onclick=function(){run(this,async()=>{
+  const sponsor=$("#a-sp").value.trim(),text=$("#a-text").value.trim();
+  if(!sponsor||!text)throw new Error("विज्ञापनदाता का नाम और शीर्षक ज़रूरी हैं।");
+  const {data,sha}=await getJSON("ads.json");
+  const f=$("#a-img").files[0];const image=f?await upImg(f):"";
+  data.push({id:Date.now(),slot:$("#a-slot").value,sponsor,text,sub:$("#a-sub").value.trim(),image,link:$("#a-link").value.trim()||"#",from:$("#a-from").value,to:$("#a-to").value});
+  await putJSON("ads.json",data,sha,"विज्ञापन: "+sponsor);
+  ["#a-sp","#a-text","#a-sub","#a-link","#a-img"].forEach(s=>$(s).value="");
+  say("ok","विज्ञापन सहेज लिया गया। साइट पर 1-2 मिनट में दिखेगा।");refresh();
+})};
+
+async function refresh(){
+  if(!cfg.token)return;
+  try{
+    const n=await getJSON("news.json"),a=await getJSON("ads.json");
+    $("#newsList").innerHTML=n.data.map(x=>`<div><span>${esc(x.title)}<br><small>${esc(x.cat)} · ${esc(x.date)}</small></span><button data-k="news" data-id="${x.id}">हटाएँ</button></div>`).join("")||"अभी कोई ख़बर नहीं।";
+    $("#adList").innerHTML=a.data.map(x=>`<div><span>${esc(x.sponsor)} – ${esc(x.text)}<br><small>${esc(x.slot)} · ${esc(x.from||"-")} से ${esc(x.to||"-")}</small></span><button data-k="ads" data-id="${x.id}">हटाएँ</button></div>`).join("")||"अभी कोई विज्ञापन नहीं।";
+  }catch(e){say("err",e.message)}
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button[data-k]");if(!b||!confirm("पक्का हटाना है?"))return;
+  run(b,async()=>{const p=b.dataset.k+".json";const {data,sha}=await getJSON(p);
+    await putJSON(p,data.filter(x=>String(x.id)!==b.dataset.id),sha,"हटाया");
+    say("ok","हटा दिया गया। साइट पर 1-2 मिनट में बदलेगा।");refresh()})
+});
+refresh();
+</script>
+</body>
+</html>
