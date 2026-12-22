@@ -2,7 +2,7 @@
  {
   "id": "a32034ea3ed",
   "title": "फुटबॉल दिग्गज माराडोना की मौत का मामला: डॉक्टरों को 3-10 साल की जेल, क्या इलाज में हुई थी लापरवाही?",
-  "cat": "विदेश",
+  "cat": "खेल",
   "place": "",
   "date": "2026-12-23",
   "img": "",
@@ -39,6 +39,71 @@
   "views": 0
  },
  {
+  "id": "a6412a3237f",
+  "title": "पहली बार ऑर्बिटल-रॉकेट के दोनों हिस्से सुरक्षित धरती पर लौटे:स्पेसएक्स का टेस्ट सफल; इससे अंतरिक्ष मिशन सस्ते होने की उम्मीद",
+  "cat": "देश",
+  "place": "",
+  "date": "2026-12-23",
+  "img": "",
+  "summary": "इलॉन मस्क की कंपनी स्पेसएक्स ने इतिहास रच दिया है। स्टारशिप स्पेसक्राफ्ट भारतीय समयानुसार, मंगलवार रात 1:40 बजे धरती पर लौटा और लॉन्च टावर ने उसे कैच कर लिया। इसी के साथ 16वीं टेस्ट फ्लाइट पूरी हो गई है। यह पहली बार है,…",
+  "source": "दैनिक भास्कर",
+  "link": "https://www.bhaskar.com/tech-auto/auto/news/spacex-starship-launch-elon-musk-success-space-mission-update-140070240.html",
+  "auto": true,
+  "views": 0
+ },
+ {
+  "id": "a3c62c0a01f",
+  "title": "पेरू में बारिश का कहर: भीषण भूस्खलन से मची तबाही, 23 लोगों की मौत; कई कारें और बसें मलबे में दबे",
+  "cat": "देश",
+  "place": "",
+  "date": "2026-12-23",
+  "img": "",
+  "summary": "",
+  "source": "अमर उजाला",
+  "link": "https://www.amarujala.com/world/landslide-kills-many-in-peru-death-toll-as-el-nino-brings-heavy-rains-2026-12-23",
+  "auto": true,
+  "views": 0
+ },
+ {
+  "id": "a393c7112a6",
+  "title": "यूपी: सीएम कमल योजना ने रचा कीर्तिमान, 3 करोड़ का लक्ष्य पार",
+  "cat": "देश",
+  "place": "",
+  "date": "2026-12-23",
+  "img": "",
+  "summary": "उत्तर प्रदेश में सीएम कमल योजना को लेकर महिलाओं का उत्साह बढ़ता जा रहा है. योजना के लिए तय 3 करोड़ के लक्ष्य से ज्यादा रजिस्ट्रेशन हो चुके हैं. अब तक 3.09 करोड़ से अधिक महिलाएं आवेदन कर चुकी हैं. मंगलवार को ही 28 लाख से…",
+  "source": "आज तक",
+  "link": "https://www.aajtak.in/uttar-pradesh/story/cm-kamal-yojana-registration-crosses-3-crore-pm-modi-first-installment-one-crore-women-ntc-vhrw-rptc-2728479-2026-12-23?utm_source=rssfeed",
+  "auto": true,
+  "views": 0
+ },
+ {
+  "id": "a8bdf92bce5",
+  "title": "बंगाल: इस्पात संयंत्र में दम घुटने से चार मजदूरों की मौत, कार्बन मोनोऑक्साइड गैस की चपेट में आए",
+  "cat": "देश",
+  "place": "",
+  "date": "2026-12-23",
+  "img": "",
+  "summary": "",
+  "source": "अमर उजाला",
+  "link": "https://www.amarujala.com/india-news/carbon-monoxide-exposure-at-steel-plant-in-west-bengal-2026-12-23",
+  "auto": true,
+  "views": 0
+ },
+ {
+  "id": "ad95e15f026",
+  "title": "बंगाल के स्टील प्लांट में कार्बन मोनोऑक्साइड गैस लीक:4 मजदूरों की मौत; कुछ दिन पहले कोयला खदान हादसे में 42 की मौत हो चुकी",
+  "cat": "देश",
+  "place": "",
+  "date": "2026-12-23",
+  "img": "",
+  "summary": "पश्चिम बंगाल के दुर्गापुर में एक प्लांट में मंगलवार रात कार्बन मोनोऑक्साइड गैस की चपेट में आने से चार मजदूरों की मौत हो गई। पुलिस के मुताबिक, मजदूर प्लांट में मेंटेनेंस का काम कर रहे थे, तभी वे जहरीली कार्बन मोनोऑक्साइड…",
+  "source": "दैनिक भास्कर",
+  "link": "https://www.bhaskar.com/national/news/durgapur-steel-plant-gas-leak-accident-workers-death-bengal-140069943.html",
+  "auto": true,
+  "views": 0
+ },
+ {
   "id": "a87af7756f7",
   "title": "जेन्सन हुआंग: चीन को एआई चिप्स की तस्करी रोकने के लिए एनवीडिया का नया प्लान, उत्तराधिकारी को लेकर भी खुलासा",
   "cat": "विदेश",
@@ -53,14 +118,27 @@
  },
  {
   "id": "a265c3cbcb2",
-  "title": "वाराणसी: SIR फॉर्म कचरे में कैसे पहुंचे, जिनसे बने दोने-पत्तल! चुनाव आयोग ने 4 अधिकारियों को थमाया नोटिस",
-  "cat": "राजनीति",
+  "title": "वाराणसी: SIR फॉर्म कचरे में कैसे पहुंचे, जिनसे बने दोने-पत्तल!",
+  "cat": "देश",
   "place": "",
   "date": "2026-12-23",
   "img": "",
   "summary": "वाराणसी में SIR के दौरान जमा किए गए वोटर लिस्ट के फॉर्म कूड़े में पहुंच गए और उनसे डिस्पोजेबल प्लेटें बना दी गईं. मामला सामने आने के बाद अब उत्तर प्रदेश के मुख्य निर्वाचन अधिकारी ने चार अधिकारियों को नोटिस जारी किया है.…",
   "source": "आज तक",
   "link": "https://www.aajtak.in/elections/assembly-chunav/story/varanasi-sir-enumeration-form-disposable-plates-four-officials-notice-ntc-vhrw-dskc-2728478-2026-12-23?utm_source=rssfeed",
+  "auto": true,
+  "views": 0
+ },
+ {
+  "id": "a3aed24f2ed",
+  "title": "बंगाल खदान हादसा: ठेका देने की प्रक्रिया पर कांग्रेस ने उठाए सवाल, दावा- मजदूर संगठन ने पहले ही दी थी चेतावनी",
+  "cat": "राजनीति",
+  "place": "",
+  "date": "2026-12-23",
+  "img": "",
+  "summary": "",
+  "source": "अमर उजाला",
+  "link": "https://www.amarujala.com/india-news/congress-seeks-answers-from-govt-over-death-of-miners-in-bengal-2026-12-23",
   "auto": true,
   "views": 0
  },
@@ -299,58 +377,6 @@
   "views": 0
  },
  {
-  "id": "ad0e39a02b5",
-  "title": "पहले भी हादसे का दाग, अब 8 की मौत… DTC ड्राइवर का पुराना रिकॉर्ड बहुत खराब, फिर क्यों थमा दी बस की स्टेयरिंग?",
-  "cat": "देश",
-  "place": "",
-  "date": "2026-12-22",
-  "img": "",
-  "summary": "दिल्ली के DTC बस हादसे में नए-नए खुलासे हो रहे हैं. जांच में खुलासा हुआ है कि ड्राइवर संजय के खिलाफ 2019 में भी सड़क हादसे का मामला दर्ज हुआ था. उस समय कोर्ट ने संजय को नसीहत देकर छोड़ दिया था.",
-  "source": "टीवी9 हिंदी",
-  "link": "https://www.tv9hindi.com/state/delhi-ncr/delhi-sangam-vihar-dtc-bus-accident-driver-sanjay-kumar-cctv-footage-investigation-8-people-dead-35-injured-4000661.html",
-  "auto": true,
-  "views": 0
- },
- {
-  "id": "ab52071c7f9",
-  "title": "पानी के लिए लोगों ने कलेक्ट्रेट में कान पकड़कर लगाई उठक-बैठक, VIDEO",
-  "cat": "देश",
-  "place": "",
-  "date": "2026-12-22",
-  "img": "",
-  "summary": "खंडवा के बिजौरा भील और दगड़िया गांव में पानी संकट से परेशान ग्रामीणों ने कलेक्ट्रेट में कान पकड़कर उठक-बैठक लगाई. मांग पूरी नहीं होने पर आंदोलन की चेतावनी दी.",
-  "source": "आज तक",
-  "link": "https://www.aajtak.in/madhya-pradesh/story/khandwa-water-crisis-villagers-protest-sit-ups-collector-office-lcln-strc-2728463-2026-12-22?utm_source=rssfeed",
-  "auto": true,
-  "views": 0
- },
- {
-  "id": "aa1841b0afb",
-  "title": "बिहार में मुजफ्फरपुर-नरकटियागंज रेलखंड पर 11 दिन का मेगा ब्लॉक, पैसेंजर और एक्सप्रेस ट्रेन होगी प्रभावित",
-  "cat": "देश",
-  "place": "",
-  "date": "2026-12-22",
-  "img": "",
-  "summary": "पूर्व मध्य रेलवे ने मुजफ्फरपुर, मोतिहारी, रक्सौल और नरकटियागंज रेलखंड पर गर्डर लॉन्चिंग के काम के चलते 22 दिसंबर 2026 से 1 जनवरी 2027 तक 11 दिनों का पावर और ट्रैफिक ब्लॉक तय किया है.",
-  "source": "एनडीटीवी ख़बर",
-  "link": "https://ndtv.in/utility-news/bihar-muzaffarpur-narkatiaganj-rail-section-11-day-mega-block-several-trains-cancelled-from-december-22-to-january-1-12501136#publisher=newsstand",
-  "auto": true,
-  "views": 0
- },
- {
-  "id": "a66636e6840",
-  "title": "राजस्थान में हाईवे पर AI रखेगा नजर, सड़क पर लगेंगे ट्रैफिक मैनेजमेंट सिस्टम",
-  "cat": "देश",
-  "place": "",
-  "date": "2026-12-22",
-  "img": "",
-  "summary": "राजस्थान के 2,447 किलोमीटर नेशनल हाईवे पर 638 करोड़ रुपये की लागत से आधुनिक ट्रैफिक मैनेजमेंट सिस्टम लगाए जाएंगे. अब AI कैमरों से सड़कों पर 24 घंटे निगरानी होगी.",
-  "source": "आज तक",
-  "link": "https://www.aajtak.in/india/news/story/rajasthan-national-highways-ai-traffic-management-system-638-crore-ntc-dhrj-rpti-2728464-2026-12-22?utm_source=rssfeed",
-  "auto": true,
-  "views": 0
- },
- {
   "id": "ada5a14080f",
   "title": "गुजरात में गुरु ग्रंथ साहिब की बेअदबी का आरोप, गुरुद्वारा गिराने के नोटिस पर पंजाब में AAP का प्रदर्शन",
   "cat": "अध्यात्म",
@@ -364,19 +390,6 @@
   "views": 0
  },
  {
-  "id": "a37b595ac09",
-  "title": "कहीं कोहरा तो कहीं भारी बारिश और बर्फबारी, क्रिसमस पर उत्तर से दक्षिण तक बिगाड़ेंगे मौसम",
-  "cat": "देश",
-  "place": "",
-  "date": "2026-12-22",
-  "img": "",
-  "summary": "देश के कई हिस्सों में अगले कुछ दिनों तक मौसम का मिजाज बिगड़ने वाला है. कहीं कोहरा, कहीं बारिश तो कहीं बर्फबारी लोगों की मुश्किलें बढ़ा सकती है.",
-  "source": "टीवी9 हिंदी",
-  "link": "https://www.tv9hindi.com/india/weather-forecast-dec-23-27-imd-fog-cold-wave-rain-snow-alert-up-bihar-delhi-jk-4000707.html",
-  "auto": true,
-  "views": 0
- },
- {
   "id": "a0d905245f8",
   "title": "चंडीगढ़ नगर निगम चुनाव से पहले CM मान की अपील, AAP को बहुमत देने की मांग; पुराने मेयर चुनाव विवाद का भी जिक्र",
   "cat": "अध्यात्म",
@@ -386,19 +399,6 @@
   "summary": "पंजाब के मुख्यमंत्री ने कहा, “लोगों को पूरे मन से आम आदमी पार्टी को वोट देकर स्पष्ट बहुमत के साथ चंडीगढ़ में एक ईमानदार सरकार बनानी चाहिए. ऐसी सरकार चुनी जानी चाहिए, जो अपने लोगों को उसी तरह की जनकल्याणकारी सुविधाएं…",
   "source": "एनडीटीवी ख़बर",
   "link": "https://ndtv.in/punjab-news/bhagwant-mann-aap-chandigarh-municipal-election-majority-appeal-12501101#publisher=newsstand",
-  "auto": true,
-  "views": 0
- },
- {
-  "id": "ac5e0123b29",
-  "title": "UP: खाद्य सुरक्षा विभाग का एक्शन, 83 बेकरियों की जांच, 61 को नोटिस",
-  "cat": "देश",
-  "place": "",
-  "date": "2026-12-22",
-  "img": "",
-  "summary": "उत्तर प्रदेश सरकार ने नव वर्ष और क्रिसमस सीजन में बेकरी और कन्फेक्शनरी की बढ़ती मांग को देखते हुए राज्य में खाद्य सुरक्षा अभियान चलाया है. इस दौरान FSDA ने पांच जनपदों की बड़ी मैनुफैक्चरिंग इकाइयों की जांच की. इनमें 61…",
-  "source": "आज तक",
-  "link": "https://www.aajtak.in/uttar-pradesh/story/up-government-action-by-food-safety-department-83-bakeries-inspected-61-issued-notices-lcln-dskc-2728331-2026-12-22?utm_source=rssfeed",
   "auto": true,
   "views": 0
  },
@@ -1014,6 +1014,19 @@
   "views": 0
  },
  {
+  "id": "a3e1dd4df3d",
+  "title": "शाहरुख़ की फ़िल्म 'किंग' में नुसरत फ़तह अली ख़ान का गाना, पाकिस्तान में इसको लेकर कैसी चर्चा",
+  "cat": "विदेश",
+  "place": "",
+  "date": "2026-12-22",
+  "img": "",
+  "summary": "नुसरत फ़तह अली ख़ान के कई गाने रिलीज़ करने वाली कंपनी ओरिएंटल स्टार एजेंसीज़ के एक पूर्व डायरेक्टर ने बीबीसी को बताया है कि इस गाने के राइट्स भारत में बेच दिए गए थे.",
+  "source": "बीबीसी हिंदी",
+  "link": "https://www.bbc.com/hindi/articles/cqkgg2nl665lo?at_medium=RSS&at_campaign=rss",
+  "auto": true,
+  "views": 0
+ },
+ {
   "id": "abac7fd1106",
   "title": "'धुरंधर जैसा ऑफर दे तो लात मार बाहर न‍िकाल दूंगा', नसीरुद्दीन शाह का बड़ा बयान, सरेआम क्यों बौखलाए एक्टर?",
   "cat": "संस्कृति",
@@ -1118,19 +1131,6 @@
   "views": 0
  },
  {
-  "id": "a4c109b3ac0",
-  "title": "अक्षर पटेल ने टी20I में किया बड़ा कमाल: POTM अवॉर्ड के मामले में हार्दिक-बुमराह को छोड़ा पीछे, चार विकेट झटके",
-  "cat": "खेल",
-  "place": "",
-  "date": "2026-12-22",
-  "img": "",
-  "summary": "",
-  "source": "अमर उजाला",
-  "link": "https://www.amarujala.com/cricket/cricket-news/axar-patel-becomes-fourth-indian-with-most-player-of-the-match-awards-in-t20is-2026-12-22",
-  "auto": true,
-  "views": 0
- },
- {
   "id": "a88a7805059",
   "title": "राशिफल 2027: 1 जनवरी का दिन इन 3 राशि वालों के लिए रहेगा शानदार, धन को लेकर मिलेगी बड़ी खुशखबरी",
   "cat": "राशिफल",
@@ -1179,6 +1179,19 @@
   "summary": "मेलबर्न में 26 दिसंबर से शुरू होने वाले बॉक्सिंग डे टेस्ट के लिए न्यूजीलैंड टीम में मिचेल सेंटनर की वापसी हुई है। ऑस्ट्रेलिया ने ऑफ स्पिनर टॉड मर्फी को स्क्वॉड में शामिल किया है। मर्फी के पास अपने होम ग्राउंड MCG पर…",
   "source": "दैनिक भास्कर",
   "link": "https://www.bhaskar.com/g/sports/cricket/news/boxing-day-test-australia-squad-todd-murphy-cummins-hazlewood-melbourne-140061279.html",
+  "auto": true,
+  "views": 0
+ },
+ {
+  "id": "a82ed5dcc27",
+  "title": "आज का शब्द: उपत्यका और सूर्यकांत त्रिपाठी \"निराला\" की कविता- मरण को जिसने वरा है",
+  "cat": "साहित्य",
+  "place": "",
+  "date": "2026-12-22",
+  "img": "",
+  "summary": "",
+  "source": "अमर उजाला",
+  "link": "https://www.amarujala.com/kavya/shabd-sangrah/aaj-ka-shabd-upatyaka-suryakant-tripathi-nirala-ki-kavita-maran-ko-jisne-vara-hai-2026-12-22",
   "auto": true,
   "views": 0
  },
