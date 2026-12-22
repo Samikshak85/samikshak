@@ -60,7 +60,6 @@ small{color:#7b8794}
 <label>दो पंक्ति का सार</label><input id="n-sum">
 <label>पूरी ख़बर <small>(अनुच्छेद बदलने के लिए खाली पंक्ति छोड़ें)</small></label><textarea id="n-body"></textarea>
 <label>फोटो (वैकल्पिक)</label><input id="n-img" type="file" accept="image/*">
-<label>YouTube वीडियो का लिंक (वैकल्पिक)</label><input id="n-vid" placeholder="https://youtu.be/...">
 <button class="go" id="pubNews">ख़बर प्रकाशित करें</button>
 </section>
 
@@ -85,7 +84,7 @@ small{color:#7b8794}
 
 <script>
 const CATS=["स्थानीय","देश","विदेश","खेल","राजनीति","संस्कृति","साहित्य","राशिफल","अध्यात्म","अन्य"];
-const PLACES=["भैरूंदा","नसरुल्लागंज","बुधनी","सीहोर","भोपाल","अन्य"];
+const PLACES=["भैरूंदा","रेहटी","इछावर","आष्टा","बुधनी","सीहोर","भोपाल","अन्य"];
 const $=s=>document.querySelector(s);
 const esc=t=>String(t||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let cfg=JSON.parse(localStorage.getItem("smk")||"{}");
@@ -131,14 +130,12 @@ async function run(btn,fn){
 
 $("#pubNews").onclick=function(){run(this,async()=>{
   const title=$("#n-title").value.trim(),body=$("#n-body").value.trim();
-  const vid=$("#n-vid").value.trim();
-  if(!title||(!body&&!vid))throw new Error("शीर्षक और पूरी ख़बर (या वीडियो लिंक) ज़रूरी हैं।");
-  if(vid&&!/(youtu\.be\/|[?&]v=|\/shorts\/|\/embed\/|\/live\/)[\w-]{11}/.test(vid))throw new Error("वीडियो का लिंक YouTube का सही लिंक नहीं लग रहा।");
+  if(!title||!body)throw new Error("शीर्षक और पूरी ख़बर ज़रूरी हैं।");
   const {data,sha}=await getJSON("news.json");
   const f=$("#n-img").files[0];const img=f?await upImg(f):"";
-  data.unshift({id:Math.max(0,...data.map(n=>n.id))+1,title,cat:$("#n-cat").value,place:$("#n-place").value,date:$("#n-date").value,img,summary:$("#n-sum").value.trim(),body,video:vid,views:0});
+  data.unshift({id:Math.max(0,...data.map(n=>n.id))+1,title,cat:$("#n-cat").value,place:$("#n-place").value,date:$("#n-date").value,img,summary:$("#n-sum").value.trim(),body,views:0});
   await putJSON("news.json",data,sha,"ख़बर: "+title);
-  ["#n-title","#n-sum","#n-body","#n-img","#n-vid"].forEach(s=>$(s).value="");
+  ["#n-title","#n-sum","#n-body","#n-img"].forEach(s=>$(s).value="");
   say("ok","ख़बर भेज दी गई है। साइट पर 1-2 मिनट में दिखेगी।");refresh();
 })};
 
