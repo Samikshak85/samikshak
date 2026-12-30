@@ -1,12 +1,51 @@
 [
  {
-  "id": "a7c7c415bfd",
-  "title": "परिसीमन आयोग का गठन: जस्टिस सतीश चंद्र शर्मा होंगे प्रमुख, दो साल का होगा कार्यकाल",
+  "id": "a49f67c7bc1",
+  "title": "मदुरै जेल में कैदियों का खूनी खेल: पत्थरबाजी और आगजनी से मचा हड़कंप; सुरक्षा कर्मियों को चलानी पड़ी गोलियां",
   "cat": "देश",
   "place": "",
   "date": "2026-12-31",
   "img": "",
-  "summary": "central government constituted Delimitation Commission it will redraw Lok Sabha and assembly constituencies",
+  "summary": "Bloody clash among inmates Madurai prison Stone-pelting spark chaos security personnel forced to open fire",
+  "source": "अमर उजाला",
+  "link": "https://www.amarujala.com/india-news/bloody-clash-among-inmates-madurai-prison-stone-pelting-spark-chaos-security-personnel-forced-to-open-fire-2026-12-31",
+  "auto": true,
+  "views": 0
+ },
+ {
+  "id": "ab07351b5a2",
+  "title": "यूपी: लखनऊ में हर दिन औसतन एक से ज्यादा लोगों की सड़क हादसों में मौत, पुलिस ने जारी किए आंकड़े",
+  "cat": "देश",
+  "place": "",
+  "date": "2026-12-31",
+  "img": "",
+  "summary": "उत्तर प्रदेश की राजधानी लखनऊ में साल 2026 के दौरान सड़क हादसों के आंकड़ों ने चिंता बढ़ा दी है।",
+  "source": "अमर उजाला",
+  "link": "https://www.amarujala.com/lucknow/lucknow-2026-road-accident-deaths-648-crime-annual-police-report-2026-12-31",
+  "auto": true,
+  "views": 0
+ },
+ {
+  "id": "af68a707bf1",
+  "title": "यूपी: आज आगरा से सीएम योगी देंगे नए साल का तोहफा, 50 हजार युवाओं को टैबलेट; 1507 बेटियों को मिलेगी स्कूटी",
+  "cat": "अध्यात्म",
+  "place": "",
+  "date": "2026-12-31",
+  "img": "",
+  "summary": "मुख्यमंत्री योगी आदित्यनाथ बृहस्पतिवार को आगरा आएंगे। वे फतेहाबाद रोड स्थित टाटा मैदान में मंडल के 50 हजार छात्र-छात्राओं को टैबलेट और 1507 छात्राओं को स्कूटी वितरित करेंगे।",
+  "source": "अमर उजाला",
+  "link": "https://www.amarujala.com/uttar-pradesh/agra/cm-yogi-distribute-tablets-and-scooters-to-students-in-agra-2026-12-30",
+  "auto": true,
+  "views": 0
+ },
+ {
+  "id": "a7c7c415bfd",
+  "title": "परिसीमन आयोग का गठन: जस्टिस सतीश चंद्र शर्मा अध्यक्ष, 2 साल का होगा कार्यकाल; सीईसी समेत कौन-कौन होंगे सदस्य?",
+  "cat": "देश",
+  "place": "",
+  "date": "2026-12-31",
+  "img": "",
+  "summary": "परिसीमन आयोग का गठन: जस्टिस सतीश चंद्र शर्मा होंगे प्रमुख, दो साल का होगा कार्यकाल- central government constituted Delimitation Commission it will redraw Lok Sabha and assembly constituencies",
   "source": "अमर उजाला",
   "link": "https://www.amarujala.com/india-news/central-government-constituted-delimitation-commission-it-will-redraw-lok-sabha-and-assembly-constituencies-2026-12-31",
   "auto": true,
@@ -39,19 +78,6 @@
   "views": 0
  },
  {
-  "id": "a0c57571608",
-  "title": "परिसीमन आयोग का गठन, दो साल कार्यकाल होगा:सुप्रीम कोर्ट के पूर्व जस्टिस अध्यक्ष, CEC ज्ञानेश कुमार और राज्यों के निर्वाचन आयुक्त इसके सदस्य",
-  "cat": "देश",
-  "place": "",
-  "date": "2026-12-31",
-  "img": "",
-  "summary": "केंद्र सरकार ने बुधवार को परिसीमन आयोग का गठन कर दिया। सुप्रीम कोर्ट के पूर्व जस्टिस सतीश चंद्र शर्मा को आयोग का अध्यक्ष नियुक्त किया गया है। मुख्य निर्वाचन आयुक्त ज्ञानेश कुमार और सभी राज्यों के राज्य निर्वाचन आयुक्त…",
-  "source": "दैनिक भास्कर",
-  "link": "https://www.bhaskar.com/national/news/delimitation-commission-formed-justice-sharma-gyanesh-kumar-india-140149084.html",
-  "auto": true,
-  "views": 0
- },
- {
   "id": "aabe214fb1a",
   "title": "Starlink India: एलन मस्क की कंपनी को भारत में लाइसेंस, अब अंबानी-Airtel से मुकाबला, ग्राहकों को क्या फायदा?",
   "cat": "देश",
@@ -61,6 +87,19 @@
   "summary": "Starlink India Licence: एलन मस्क की सैटेलाइट इंटरनेट कंपनी स्टारलिंक को भारत में सेवाएं देने के लिए लाइसेंस मिल गया है। इसके साथ ही भारतीय सैटेलाइट इंटरनेट बाजार में प्रतिस्पर्धा तेज होने की उम्मीद है। मुकेश अंबानी की…",
   "source": "वनइंडिया हिंदी",
   "link": "https://hindi.oneindia.com/news/india/starlink-india-licence-can-elon-musk-challenge-jio-and-airtel-what-customers-may-gain-1715187.html",
+  "auto": true,
+  "views": 0
+ },
+ {
+  "id": "af73409ab07",
+  "title": "महज 7 सेकंड में उजड़ गया परिवार, तेज रफ्तार स्कॉर्पियो ने बाइक सवार मामा-मामी और भांजे को कुचला",
+  "cat": "देश",
+  "place": "",
+  "date": "2026-12-31",
+  "img": "",
+  "summary": "हरियाणा के यमुनानगर में तेज रफ्तार स्कॉर्पियो ने एक परिवार की खुशियां छीन लीं. महज 7 सेकंड में हुए भीषण हादसे में बाइक सवार मामा-मामी और भांजे की मौत हो गई. हादसा CCTV में कैद हुआ है.",
+  "source": "एनडीटीवी ख़बर",
+  "link": "https://ndtv.in/india/haryana-family-devastated-just-7-seconds-speeding-scorpio-ran-over-man-his-wife-and-their-nephew-traveling-on-motorcycle-12532410#publisher=newsstand",
   "auto": true,
   "views": 0
  },
@@ -221,32 +260,6 @@
   "views": 0
  },
  {
-  "id": "a170d1bb930",
-  "title": "सूरज नहीं निकलने से परेशान हैं? बिना धूप ऐसे सुखाएं कपड़े",
-  "cat": "देश",
-  "place": "",
-  "date": "2026-12-30",
-  "img": "",
-  "summary": "सर्दियों में धूप कम निकलने के कारण कपड़े सुखाना मुश्किल हो जाता है. कई बार कपड़े घंटों बाद भी गीले रहते हैं और उनमें सीलन की बदबू आने लगती है. ऐसे में यहां हम आपको कुछ आसान ट्रिक्स बता रहे हैं जिन्हें अपनाकर आप बिना धूप…",
-  "source": "आज तक",
-  "link": "https://www.aajtak.in/lifestyle/news/story/how-to-dry-clothes-in-winters-without-sunshine-winter-clothes-drying-tips-bina-dhoop-kaise-kapde-sukhayen-tvisp-dskc-2735235-2026-12-30?utm_source=rssfeed",
-  "auto": true,
-  "views": 0
- },
- {
-  "id": "af9cbd6090e",
-  "title": "महिला ने 11-साल के लड़के से मासूम की हत्या करवाई:बच्चा पड़ोस में रहता था, उसकी मां से पति के अफेयर का शक; हैदराबाद पुलिस ने अरेस्ट किया",
-  "cat": "देश",
-  "place": "",
-  "date": "2026-12-30",
-  "img": "",
-  "summary": "हैदराबाद में एक महीने पुराने 2 साल की मासूम की मौत के मामले में नया खुलासा हुआ है। पुलिस के मुताबिक, बच्चे की पानी के टैंक में गिरने से मौत हुई थी। उस वक्त इसे हादसा माना गया लेकिन यह मर्डर का मामला था। पुलिस ने 45 साल…",
-  "source": "दैनिक भास्कर",
-  "link": "https://www.bhaskar.com/national/news/hyderabad-child-murder-case-neighbor-woman-arrested-140148836.html",
-  "auto": true,
-  "views": 0
- },
- {
   "id": "abbe4fdf2ac",
   "title": "खेलों से निखरेगी बुंदेलखंड की प्रतिभा, विधानसभा कप के फाइनल में बोले डिप्टी सीएम केशव मौर्य",
   "cat": "खेल",
@@ -373,19 +386,6 @@
   "summary": "मंत्री प्रवेश वर्मा ने कहा कि सरकार सड़क रखरखाव की पारंपरिक व्यवस्था से आगे बढ़कर वैज्ञानिक आंकड़ों और आधुनिक तकनीक के आधार पर सड़क नेटवर्क का प्रबंधन करना चाहती है.",
   "source": "टीवी9 हिंदी",
   "link": "https://www.tv9hindi.com/india/delhi-roads-3d-digital-map-scientific-maintenance-1800-km-survey-done-4008225.html",
-  "auto": true,
-  "views": 0
- },
- {
-  "id": "a33bc235fc4",
-  "title": "अडाणी ग्रुप बोला- आदिवासियों की जमीन गिफ्ट में नहीं मिली:कांग्रेस ने गलत आंकड़े पेश किए, सरकारी जमीन और दूसरे प्रोजेक्ट्स को भी हमारा बताया",
-  "cat": "राजनीति",
-  "place": "",
-  "date": "2026-12-30",
-  "img": "",
-  "summary": "अडाणी ग्रुप ने आदिवासियों की 1.5 लाख एकड़ जमीन मिलने के कांग्रेस के आरोप को खारिज किया है। कंपनी ने कहा कि कांग्रेस ने गलत आंकड़े पेश किए हैं। कांग्रेस ने सरकारी जमीन, दूसरी कंपनियों के प्रोजेक्ट और प्रस्तावित…",
-  "source": "दैनिक भास्कर",
-  "link": "https://www.bhaskar.com/national/news/adani-group-statement-congress-land-allegations-fact-check-140148591.html",
   "auto": true,
   "views": 0
  },
@@ -559,19 +559,6 @@
   "views": 0
  },
  {
-  "id": "a6815693553",
-  "title": "कीर्ति आजाद का आरोप- महुआ मोइत्रा ने फर्जी बिल बनाए:दावा- इससे ₹29.58 लाख रुपए की टैक्स चोरी; लोकसभा स्पीकर को 17 पन्नों का लेटर",
-  "cat": "राजनीति",
-  "place": "",
-  "date": "2026-12-30",
-  "img": "",
-  "summary": "ममता तृणमूल कांग्रेस के सांसद कीर्ति आजाद ने अपनी ही पार्टी की महुआ मोइत्रा पर फर्जी बिल बनाने का आरोप लगाया है। उन्होंने बुधवार को लोकसभा स्पीकर ओम बिरला को 17 पन्नों का लेटर देकर एथिक्स कमेटी से जांच की मांग की। आरोप…",
-  "source": "दैनिक भास्कर",
-  "link": "https://www.bhaskar.com/g/national/news/delhi-kirti-azad-complaint-mahua-moitra-tax-fraud-ethics-committee-140146214.html",
-  "auto": true,
-  "views": 0
- },
- {
   "id": "ac53e471ec7",
   "title": "उत्तर प्रदेश चुनाव में मोहम्मद शमी एनडीए के लिए कितने फ़ायदेमंद साबित होंगे?",
   "cat": "राजनीति",
@@ -581,19 +568,6 @@
   "summary": "ये तय हो गया है कि मोहम्मद शमी यूपी विधानसभा चुनाव में एनडीए की तरफ़ से बॉलिंग करने वाले हैं. एक्सपर्ट्स मानते हैं कि शमी के जरिए आरएलडी मुस्लिम वोट को एनडीए के पाले में लाना चाहती है.",
   "source": "बीबीसी हिंदी",
   "link": "https://www.bbc.com/hindi/articles/cxr552gmy58zo?at_medium=RSS&at_campaign=rss",
-  "auto": true,
-  "views": 0
- },
- {
-  "id": "a1e6cf459ab",
-  "title": "असम में सुतिया समुदाय का कांग्रेस मुख्यालय पर प्रदर्शन:फर्नीचर तोड़े, आग लगाई; यूथ कांग्रेस पर समाज के खिलाफ आपत्तिजनक पोस्ट करने का आरोप",
-  "cat": "राजनीति",
-  "place": "",
-  "date": "2026-12-30",
-  "img": "",
-  "summary": "इंडियन यूथ कांग्रेस (IYC) के सोशल मीडिया पोस्ट को लेकर विवाद बढ़ गया है। पोस्ट में सुतिया समुदाय के खिलाफ अपमानजनक टिप्पणी किए जाने से नाराज समुदाय के सदस्यों ने बुधवार को असम कांग्रेस मुख्यालय राजीव भवन के बाहर प्रदर्शन…",
-  "source": "दैनिक भास्कर",
-  "link": "https://www.bhaskar.com/g/national/news/assam-youth-congress-office-vandalism-sutia-community-protest-140144410.html",
   "auto": true,
   "views": 0
  },
@@ -611,19 +585,6 @@
   "views": 0
  },
  {
-  "id": "a782b98b997",
-  "title": "रिजिजू के बुलाने पर स्पीकर की टी-पार्टी में पहुंचे अखिलेश:PM मोदी-शाह और राजनाथ के जाने के बाद बिरला से मिले; राहुल-प्रियंका ने बनाई दूरी",
-  "cat": "अध्यात्म",
-  "place": "",
-  "date": "2026-12-30",
-  "img": "",
-  "summary": "लोकसभा स्पीकर ओम बिरला ने बुधवार को संसद का शीतकालीन सत्र खत्म होने के बाद टी-पार्टी रखी। इसमें समाजवादी पार्टी प्रमुख अखिलेश यादव भी पहुंचे। केंद्रीय मंत्री किरेन रिजिजू ने उन्हें स्पीकर से मिलने के लिए दो बार बुलाया…",
-  "source": "दैनिक भास्कर",
-  "link": "https://www.bhaskar.com/g/national/news/speaker-tea-party-parliament-pm-modi-akhilesh-yadav-rahul-gandhi-140144016.html",
-  "auto": true,
-  "views": 0
- },
- {
   "id": "ada524d32df",
   "title": "संसद का शीतकालीन सत्र खत्म, सदनों ने 128.5% प्रोडक्टिविटी के साथ बनाया रिकॉर्ड, किन-किन मुद्दों पर हुई बहस?",
   "cat": "राजनीति",
@@ -637,15 +598,15 @@
   "views": 0
  },
  {
-  "id": "a192ad498cb",
-  "title": "10वीं के छात्र पढ़ेंगे ऑपरेशन सिंदूर की कहानी:नई NCERT किताब में नक्सल-मुक्त भारत, डेटा चोरी का जिक्र; रक्षा क्षेत्र में आत्मनिर्भरता पर भी चैप्टर",
-  "cat": "साहित्य",
+  "id": "a38a2cb256e",
+  "title": "असम में सुटिया समुदाय कौन है, जिस पर यूथ कांग्रेस की 'विवादित' टिप्पणी से नाराज़ हुए सीएम सरमा",
+  "cat": "राजनीति",
   "place": "",
   "date": "2026-12-30",
   "img": "",
-  "summary": "सोशल साइंस की NCERT की नई किताब में 10वीं के छात्र ऑपरेशन सिंदूर और नक्सल-मुक्त भारत के बारे में पढ़ेंगे। किताब में देश की सुरक्षा को होने वाले खतरों का भी जिक्र है। इनमें विदेशी हमला, आतंकवाद, साइबर अटैक और डेटा चोरी…",
-  "source": "दैनिक भास्कर",
-  "link": "https://www.bhaskar.com/g/national/news/ncert-class-10-social-science-book-naxal-free-india-cyber-attack-140143426.html",
+  "summary": "असम के सुटिया समुदाय ने इंडियन यूथ कांग्रेस की एक सोशल मीडिया पोस्ट पर कड़ी आपत्ति जताई है. संगठन ने इसे समुदाय की पहचान और गरिमा का अपमान बताते हुए सार्वजनिक माफ़ी की मांग की है. आख़िर सुटिया समुदाय का इतिहास क्या है…",
+  "source": "बीबीसी हिंदी",
+  "link": "https://www.bbc.com/hindi/articles/c35yyx7zdr11o?at_medium=RSS&at_campaign=rss",
   "auto": true,
   "views": 0
  },
@@ -659,19 +620,6 @@
   "summary": "ओडिशा सरकार आदिवासी समुदायों की जिंदगी में बदलाव लाने के लिए शिक्षा, रोजगार, आवास और बुनियादी सुविधाओं पर जोर दे रही है। मुख्यमंत्री मोहन चरण माझी के नेतृत्व में राज्य में अनुसूचित जनजाति (ST) और विशेष रूप से कमजोर…",
   "source": "वनइंडिया हिंदी",
   "link": "https://hindi.oneindia.com/news/india/odisha-tribal-development-schemes-education-livelihoods-housing-1714645.html",
-  "auto": true,
-  "views": 0
- },
- {
-  "id": "a437ba82615",
-  "title": "शरद पवार की जिंदगी पर बनेगी बायोपिक:फिल्म ‘मी शरद पवार’ 13 भाषाओं में रिलीज होगी, बेटी सुप्रिया ने फर्स्ट लुक शेयर किया",
-  "cat": "संस्कृति",
-  "place": "",
-  "date": "2026-12-30",
-  "img": "",
-  "summary": "राष्ट्रवादी कांग्रेस पार्टी (शरदचंद्र पवार) के अध्यक्ष शरद पवार की जिंदगी पर बायोपिक बनेगी। ‘मी शरद पवार-सत्ता नहीं, सेवा' का पहला पोस्टर जारी हो गया है। फिल्म को 13 भाषाओं में बनाने की तैयारी है। बुधवार को उनकी बेटी…",
-  "source": "दैनिक भास्कर",
-  "link": "https://www.bhaskar.com/g/national/news/sharad-pawar-biopic-mee-sharad-pawar-film-release-date-poster-140143250.html",
   "auto": true,
   "views": 0
  },
@@ -754,6 +702,19 @@
   "views": 0
  },
  {
+  "id": "a0e83705492",
+  "title": "'विपक्ष का झूठ बेनकाब' आदिवासियों के मुद्दे पर संसद में घमासान के बाद PM मोदी का विपक्ष पर हमला, क्या कुछ कहा?",
+  "cat": "राजनीति",
+  "place": "",
+  "date": "2026-12-30",
+  "img": "",
+  "summary": "आदिवासी समुदायों के अधिकार, जल-जंगल-जमीन और उनके विकास को लेकर संसद में सत्ता पक्ष और विपक्ष के बीच जोरदार टकराव देखने को मिला। कांग्रेस अध्यक्ष और राज्यसभा में नेता प्रतिपक्ष मल्लिकार्जुन खड़गे ने बीजेपी और RSS पर…",
+  "source": "वनइंडिया हिंदी",
+  "link": "https://hindi.oneindia.com/news/india/pm-modi-says-opposition-lies-exposed-after-tribal-rights-parliament-debate-kharge-jp-nadda-1714589.html",
+  "auto": true,
+  "views": 0
+ },
+ {
   "id": "a0df753c77b",
   "title": "धन लाभ के लिए बेहद खास हैं फेंगशुई सिक्के, जानें इन्हें घर में रखने की सही जगह",
   "cat": "राशिफल",
@@ -806,6 +767,19 @@
   "views": 0
  },
  {
+  "id": "a59b939311a",
+  "title": "यूपी: चुनाव से पहले योगी सरकार का बड़ा दांव, बढ़ाई जाएगी इन तीन कैटेगरी की पेंशन; एक करोड़ से ज्यादा को लाभ",
+  "cat": "राजनीति",
+  "place": "",
+  "date": "2026-12-30",
+  "img": "",
+  "summary": "Yogi government: यूपी चुनाव के पहले योगी सरकार बड़ा तोहफा देने जा रही है। 31 दिसंबर को होने वाली कैबिनेट बैठक में पेंशन राशि बढ़ाने का फैसला हो सकता है।",
+  "source": "अमर उजाला",
+  "link": "https://www.amarujala.com/lucknow/up-yogi-government-makes-a-major-move-ahead-of-elections-pensions-for-these-three-categories-to-be-increase-2026-12-30",
+  "auto": true,
+  "views": 0
+ },
+ {
   "id": "a71de5bec1b",
   "title": "पेंटागन रिपोर्ट: ताइवान पर कब्जे की तैयारी में चीन? अरुणाचल पर भी दावा, भारत-पाकिस्तान को लेकर कही ये बात",
   "cat": "विदेश",
@@ -841,19 +815,6 @@
   "summary": "महिला विश्व ब्लिट्ज चैंपियनशिप में 11 साल की बोधना शिवानंदन ने कोनेरू हम्पी को हराकर दूसरा स्थान हासिल कर लिया। वह इससे पहले बिबिसारा अस्साउबायेवा को भी मात दे चुकी हैं और शीर्ष पर मौजूद सॉन्ग युक्सिन से सिर्फ आधा अंक…",
   "source": "अमर उजाला",
   "link": "https://www.amarujala.com/sports/11-year-old-bodhana-sivanandan-stuns-humpy-moves-to-second-at-women-s-world-blitz-championship-2026-12-30",
-  "auto": true,
-  "views": 0
- },
- {
-  "id": "a6a68f75e83",
-  "title": "बॉक्स ऑफिस: 200 करोड़ के पार हुई 'किंग', 500 करोड़ की दहलीज पर 'एवेंजर्स डूम्सडे'; जानें बुधवार का कलेक्शन",
-  "cat": "संस्कृति",
-  "place": "",
-  "date": "2026-12-30",
-  "img": "",
-  "summary": "साल के आखिर में बॉक्स ऑफिस पर 'किंग' राज कर रही है। 'एवेंजर्स डूम्सडे' भी सिनेमाघरों में अच्छा प्रदर्शन कर रही है। जानिए इन दोनों फिल्मों ने बुधवार को कितनी कमाई की है।",
-  "source": "अमर उजाला",
-  "link": "https://www.amarujala.com/entertainment/bollywood/box-office-collection-king-crosses-200-crore-in-india-avengers-doomsday-nears-500-crore-mark-2026-12-30",
   "auto": true,
   "views": 0
  },
@@ -1053,19 +1014,6 @@
   "views": 0
  },
  {
-  "id": "ab4e484fc72",
-  "title": "भास्कर अपडेट्स:शरद पवार की बायोपिक का ऐलान; सुप्रिया ने फर्स्ट-लुक पोस्टर शेयर किया",
-  "cat": "संस्कृति",
-  "place": "",
-  "date": "2026-12-30",
-  "img": "",
-  "summary": "एनसीपी (एसपी) की कार्यकारी अध्यक्ष सुप्रिया सुले ने बुधवार को अपने पिता और पार्टी प्रमुख शरद पवार की आधिकारिक बायोपिक का फर्स्ट-लुक पोस्टर जारी किया। 'मी शरद पवार - सत्ता नहीं, सेवा' शीर्षक वाली यह फिल्म 86 वर्षीय नेता…",
-  "source": "दैनिक भास्कर",
-  "link": "https://www.bhaskar.com/g/national/news/west-bengal-fake-encounter-supreme-court-cbi-investigation-140141338.html",
-  "auto": true,
-  "views": 0
- },
- {
   "id": "abd4952a884",
   "title": "आज का लव राशिफल 31 दिसंबर 2026: साल के आखिरी दिन किसी की अधूरी मोहब्बत को मिल सकता है नया मुकाम",
   "cat": "राशिफल",
@@ -1179,19 +1127,6 @@
   "summary": "साल 2026 खत्म होने जा रहा है। 2027 भारतीय खेलों के लिहाज से अहम है। भले ही लॉस ओलंपिक का आयोजन 2028 में होना है, लेकिन इसका कोटा हासिल करने के लिहाज से भारतीय खिलाड़ियों के सामने आने वाला साल चुनौतीपूर्ण होने वाला है।",
   "source": "अमर उजाला",
   "link": "https://www.amarujala.com/sports/year-2027-a-major-test-in-preparation-for-the-los-angeles-olympics-with-the-challenge-of-securing-quota-spots-2026-12-30",
-  "auto": true,
-  "views": 0
- },
- {
-  "id": "ac6a28464d0",
-  "title": "काशी विश्वनाथ मंदिर का 3km इलाका भीड़ से ब्लॉक:अयोध्या में होटल फुल, महाकाल में रोज 3 लाख लोग पहुंच रहे; धार्मिक पर्यटन 11% बढ़ा",
-  "cat": "संस्कृति",
-  "place": "",
-  "date": "2026-12-30",
-  "img": "",
-  "summary": "नए साल से पहले देश के प्रमुख धार्मिक स्थलों पर श्रद्धालुओं की भारी भीड़ उमड़ रही है। अयोध्या, वाराणसी, मथुरा-वृंदावन, उज्जैन, केरलम और आंध्र प्रदेश के मंदिरों में दर्शन के लिए लंबी कतारें लगी हैं। यहां लाखों लोग पहुंच…",
-  "source": "दैनिक भास्कर",
-  "link": "https://www.bhaskar.com/g/national/news/ayodhya-kashi-mathura-ujjain-tirupati-new-year-crowd-hotel-booking-140140485.html",
   "auto": true,
   "views": 0
  },
